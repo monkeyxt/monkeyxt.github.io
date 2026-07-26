@@ -4,7 +4,7 @@ image = "/about/profile.jpg"
 image_alt = "Profile Picture"
 +++
 
-I am a software engineer at [Logiqal](https://www.logiqal.com/) working on neutral atom quantum computers.
+I am an engineer at [Logiqal](https://www.logiqal.com/) working on low-level control systems for neutral atom quantum computers.
 
 I was a BE/MS student at [Dartmouth College](https://home.dartmouth.edu/) majoring in Electrical Engineering as part of the [Dual Degree Program](https://engineering.dartmouth.edu/undergraduate/dual). I was advised by [Mattias Fitzpatrick](https://engineering.dartmouth.edu/community/faculty/mattias-fitzpatrick). I am broadly interested in quantum information science. My more recent focus has spanned superconducting qubits, computational quantum optics, and combinatorial optimization.
 
