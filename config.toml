@@ -37,6 +37,13 @@ pygmentsUseClasses = true
 [permalinks]
   posts = "/:title/"
 
+[markup.goldmark.extensions.passthrough]
+  enable = true
+
+[markup.goldmark.extensions.passthrough.delimiters]
+  inline = [['$', '$'], ['\(', '\)']]
+  block = [['$$', '$$'], ['\[', '\]']]
+
 [markup.goldmark.renderer]
   # Allow HTML in Markdown
   unsafe = true
