@@ -14,5 +14,5 @@ I also spent some time working at [Hudson River Trading](https://www.hudsonriver
 
 I am from the beautiful city of [Hangzhou, China](https://en.wikipedia.org/wiki/Hangzhou), and grew up in [Vancouver, Canada](https://en.wikipedia.org/wiki/Vancouver).
 
-[Email](mailto:t.th@dartmouth.edu) / [Github](https://github.com/monkeyxt) / [LinkedIn](https://www.linkedin.com/in/txia23/)
+[Email](mailto:t.th@dartmouth.edu) / [Github](https://github.com/monkeyxt) / [LinkedIn](https://www.linkedin.com/in/txia23/) / [Google Scholar](https://scholar.google.com/citations?user=RlEbB3IAAAAJ&hl=en)
 
